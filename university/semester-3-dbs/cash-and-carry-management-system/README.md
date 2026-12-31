@@ -137,4 +137,10 @@ cash-and-carry-management-system/
 
 ## Team
 
-Group project. Team in the report: Muhammad Mustafa Khan (group leader), Zahra Bibi, Ahmed Shams, Mavia Nasseem and Mesam Ali. Instructor: Sir Kashif Rizwan.
+Group project. Team in the report: 
+1. Muhammad Mustafa Khan (group leader)
+2. Zahra Bibi
+3. Ahmed Shams
+4. Mavia Nasseem
+5. Malik Mesam Ali 
+Instructor: Sir Kashif Rizwan.
