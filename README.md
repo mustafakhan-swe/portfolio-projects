@@ -14,6 +14,7 @@ My portfolio of university projects, personal projects and my web development le
 
 | Project | Folder | Built with |
 | --- | --- | --- |
+| Cash and Carry Management System (Semester 3, Database Systems) | [`university/semester-3-dbs/cash-and-carry-management-system/`](university/semester-3-dbs/cash-and-carry-management-system/) | C#, Windows Forms, Oracle XE 11g |
 | Full-Stack Web Dev, 90-day goal (4 HTML lessons, 7 CSS lessons) | [`journey/full-stack-90-days/`](journey/full-stack-90-days/) | HTML, CSS |
 | Resume page | [`journey/full-stack-90-days/03-projects/01-resume/`](journey/full-stack-90-days/03-projects/01-resume/) | HTML |
 | HTML project 2 | [`journey/full-stack-90-days/03-projects/02-html-project-2/`](journey/full-stack-90-days/03-projects/02-html-project-2/) | HTML |
