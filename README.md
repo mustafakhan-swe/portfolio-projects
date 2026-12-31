@@ -6,7 +6,7 @@ My portfolio of university projects, personal projects and my web development le
 
 | Folder | What's inside |
 | --- | --- |
-| [`journey/`](journey/) | My learning journey, step by step |
+| [`journey/`](journey/) | My learning journey, step by step, numbered in the order I learned it |
 | [`university/`](university/) | Projects and assignments from university |
 | [`personal/`](personal/) | My own projects outside university |
 
@@ -14,9 +14,10 @@ My portfolio of university projects, personal projects and my web development le
 
 | Project | Folder | Built with |
 | --- | --- | --- |
-| Full-Stack Web Dev, 90-day goal | [`journey/full-stack-90-days/`](journey/full-stack-90-days/) | HTML, CSS |
-| Resume Project | [`journey/full-stack-90-days/HTML/`](journey/full-stack-90-days/HTML/) | HTML |
-| Recipe Website Project | [`journey/full-stack-90-days/Projects/Using HTML and CSS/Recipe Website Project/`](<journey/full-stack-90-days/Projects/Using HTML and CSS/Recipe Website Project/>) | HTML, CSS |
+| Full-Stack Web Dev, 90-day goal (4 HTML lessons, 7 CSS lessons) | [`journey/full-stack-90-days/`](journey/full-stack-90-days/) | HTML, CSS |
+| Resume page | [`journey/full-stack-90-days/03-projects/01-resume/`](journey/full-stack-90-days/03-projects/01-resume/) | HTML |
+| HTML project 2 | [`journey/full-stack-90-days/03-projects/02-html-project-2/`](journey/full-stack-90-days/03-projects/02-html-project-2/) | HTML |
+| Recipe website | [`journey/full-stack-90-days/03-projects/03-recipe-website/`](journey/full-stack-90-days/03-projects/03-recipe-website/) | HTML, CSS |
 
 New university and personal projects get a row here as they are added.
 
